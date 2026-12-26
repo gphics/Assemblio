@@ -1,8 +1,8 @@
-import Link from "next/link"
-import HorizontalLogo from "../../public/assemblio-horizontal-logo.svg"
-import Image from "next/image"
+import Link from "next/link";
+import HorizontalLogo from "../../public/assemblio-horizontal-logo.svg";
+import Image from "next/image";
 
-function NavBarComponent({ pageTitle }: { pageTitle:string }) {
+function NavBarComponent({ pageTitle }: { pageTitle: string }) {
   return (
     <div className=" flex p-4 shadow-md w-screen  items-center z-[999] ">
       <Link href={"/"}>
@@ -11,9 +11,9 @@ function NavBarComponent({ pageTitle }: { pageTitle:string }) {
 
       <span className="font-bold text-gray-300 mx-5">| </span>
 
-      <Link href={"/"+pageTitle} className="font-bold hover:text-primary-neutral"> {pageTitle} </Link >
+      <h2 className="font-bold hover:text-primary-neutral capitalize"> {pageTitle} </h2>
     </div>
   );
 }
 
-export default NavBarComponent
+export default NavBarComponent;

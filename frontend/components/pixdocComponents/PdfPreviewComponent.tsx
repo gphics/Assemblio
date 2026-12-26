@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 import { v4 as randomUUID } from "uuid";
 import { IoArrowBack, IoArrowDown } from "react-icons/io5";
 type currentPageType = "upload" | "transform" | "preview";
-import Logo from "@/public/assemblio-icon.svg";
+import pixdocLogo from "@/public/modulesIcon/pixdoc.svg";
 import Image from "next/image";
 import { FaFilePdf } from "react-icons/fa6";
 
@@ -70,12 +70,15 @@ function PdfPreviewComponent({
       {progressState ? (
         // progress tracker
         <div className="h-full flex flex-col justify-center items-center mx-auto my-auto">
-          <Image className="animate-pulse size-35" src={Logo} alt="logo" />
+          <Image
+            className="animate-pulse size-35"
+            src={pixdocLogo}
+            alt="logo"
+          />
           <h2>{progressState}</h2>
         </div>
       ) : (
-          
-          // if pdf generation is complete
+        // if pdf generation is complete
         <section className="my-1 mx-auto w-full flex justify-around items-center ">
           <button
             onClick={() => changeCurrentPage("transform")}
