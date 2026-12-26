@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="325" height="346" viewBox="0 0 325 346" fill="none">
+  <!-- Back overlapping frame -->
+  <path
+    d="M 115 73 L 115 44 A 22 22 0 0 1 146.8 24.3 L 284 92.9 A 34 34 0 0 1 302.8 123.3 L 302.8 232 A 34 34 0 0 1 284.6 262.1 L 255 277.5"
+    stroke="#E6007E"
+    stroke-width="34"
+    stroke-linecap="butt"
+    stroke-linejoin="round"
+  />
+  <!-- Front open frame -->
+  <path
+    d="M 149 264 L 54 311.5 A 22 22 0 0 1 22.2 291.8 L 22.2 126 A 34 34 0 0 1 71.4 95.6 L 198 158.9 A 34 34 0 0 1 216.8 189.3 L 216.8 323"
+    stroke="#E6007E"
+    stroke-width="34"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
