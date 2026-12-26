@@ -102,7 +102,7 @@ function PdfPreviewComponent({
 
       {/* For mobile only */}
 
-      {generatedPDFUrl && (
+      {!progressState && generatedPDFUrl && (
         <section className="my-auto  h-[40%] flex flex-col justify-center items-center sm:hidden">
           <FaFilePdf className="size-40 animate-pulse text-primary-neutral" />
           <button
@@ -116,7 +116,7 @@ function PdfPreviewComponent({
       )}
 
       {/* For desktop only */}
-      {generatedPDFUrl && (
+      {!progressState && generatedPDFUrl && (
         <iframe
           src={generatedPDFUrl}
           className="hidden sm:block w-full h-full rounded-md"

@@ -13,15 +13,19 @@ function page() {
     { title: "docshift", Logo: DocshiftLogo },
     { title: "voxdoc", Logo: VoxdocLogo },
   ];
-  return (   
-    <div className="flex flex-col">
-      <NavBarComponent  pageTitle="Modules" />
+  return (
+    <div className="flex flex-col w-full h-screen">
+      <NavBarComponent pageTitle="Modules" />
 
-      <section className="flex my-3 flex-wrap w-[85%] justify-around mx-auto items-center">
+      <section className="flex my-3 flex-wrap w-[85%] mx-auto my-auto justify-around">
         {moduleArr.map((elem, i) => {
           return (
-            <Link className="capitalize size-30 shadow-md rounded-md flex flex-col justify-center items-center my-2 hover:bg-primary-light" href={"/" + elem.title} key={i}>
-              <Image  className="size-15" alt={elem.title} src={elem.Logo} />
+            <Link
+              className="capitalize size-30 shadow-md rounded-md flex flex-col justify-center items-center my-2 hover:bg-primary-light"
+              href={"/" + elem.title}
+              key={i}
+            >
+              <Image className="size-15" alt={elem.title} src={elem.Logo} />
               <span> {elem.title} </span>
             </Link>
           );

@@ -99,7 +99,7 @@ function ImgTransformationComponent({
   return (
     <div className="flex flex-col flex-1 items-center justify-center">
       {/* first  component */}
-      <header className="flex justify-between items-center w-[50vw] max-w-[200px] mb-2">
+      <header className="flex justify-between items-center w-[50vw] max-w-[200px] my-2">
         <h3 className="text-[.9em] font-bold">
           Total Pages ({uploadedImgs?.length})
         </h3>
