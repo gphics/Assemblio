@@ -1,15 +1,15 @@
 "use client";
 import Image from "next/image";
-import AssemblioIcon from "../../public/assemblio-icon.svg";
-import { FaImage } from "react-icons/fa";
-import {type ChangeEvent } from "react";
+import PixdocIcon from "../../public/modulesIcon/pixdoc.svg";
+import { type ChangeEvent } from "react";
+import {MdCloudUpload } from "react-icons/md";
 
 type currentPageType = "upload" | "transform" | "preview";
 function ImgUploadComponent({
   changeCurrentPage,
   handleInputChange,
 }: {
-  handleInputChange:(e:ChangeEvent<HTMLInputElement>)=>void;
+  handleInputChange: (e: ChangeEvent<HTMLInputElement>) => void;
   changeCurrentPage: (value: currentPageType) => void;
 }) {
   return (
@@ -17,7 +17,7 @@ function ImgUploadComponent({
       <Image
         className="w-[80px] my-2"
         alt="Assemblio Icon"
-        src={AssemblioIcon}
+        src={PixdocIcon}
         loading="eager"
       />
       <h2 className="text-2xl  font-bold">Upload Your Images</h2>
@@ -35,7 +35,7 @@ function ImgUploadComponent({
         className="flex justify-center items-center text-white cursor-pointer bg-primary-neutral rounded-full px-6 py-2 hover:bg-primary-dark"
         htmlFor="img-upload-input"
       >
-        <FaImage /> <span className="ml-2">Upload Images</span>
+        <MdCloudUpload className="size-7" /> <span className="ml-2">Upload Images</span>
       </label>
       <small className="text-sm my-2">Supports JPG, PNG, WEBP, & BMP</small>
     </div>

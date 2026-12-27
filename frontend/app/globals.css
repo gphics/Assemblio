@@ -11,6 +11,7 @@
   --color-primary-light: #FCE4F1;
   --color-text-primary: #0F172A;
   --color-text-secondary: #64748B;
+  --color-overlay:rgba(15, 23, 42, 0.5);
   --font-primary: var(--font-jakarta)
 }
 
