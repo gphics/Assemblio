@@ -11,6 +11,8 @@
   "dependencies": {
     "@dnd-kit/helpers": "^0.5.4",
     "@dnd-kit/react": "^0.5.4",
+    "@oxidocs/wasm": "^0.10.1",
+    "@s8fy/pptx-converter": "^1.12.0",
     "dexie": "^4.4.7",
     "next": "16.5.3",
     "pdf-lib": "^1.17.1",
