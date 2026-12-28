@@ -10,7 +10,7 @@ import { v4 as randomUUID } from "uuid";
 import { FaFilePdf } from "react-icons/fa";
 
 type currentPageType = "upload" | "transform" | "preview";
-
+ 
 function ImgTransformationComponent({
   uploadedImgs,
   handleImgsReOrdering,

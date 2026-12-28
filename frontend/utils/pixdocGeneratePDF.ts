@@ -32,7 +32,7 @@ export default async function (standardizedImgs: (File | Blob)[]) {
             height
         })
 
-        page.drawText(`${x + 1}`, {
+        page.drawText(`${x + 1}`, {   
             x: pageWidth / 2,
             y: 20,
             size: 12

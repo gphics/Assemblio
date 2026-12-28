@@ -3,7 +3,7 @@ import { PDFDocument } from "pdf-lib";
 /**
  * @description This function merges multiple pdfs together
  * @param pdfFiles 
- * @returns bytes
+ * @returns blob
  */
 export default async function (pdfFiles: (File | Blob)[]) {
     const mergedPdf = await PDFDocument.create()
@@ -20,5 +20,13 @@ export default async function (pdfFiles: (File | Blob)[]) {
         pages.forEach(page => mergedPdf.addPage(page))
     }
 
-    return await mergedPdf.save()
+    const pdfBytes = await mergedPdf.save()
+
+    const pdfBuffer = new ArrayBuffer(pdfBytes.byteLength)
+
+    new Uint8Array(pdfBuffer).set(pdfBytes)
+
+    const blob = new Blob([pdfBuffer], { type: "application/pdf" })
+    
+    return blob
 }

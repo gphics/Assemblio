@@ -23,7 +23,7 @@ export default function PDFReadyComponent({
     const formattedFileName =
       fileData.fileName.length > 30 ? fileData.fileName.slice(0, 27) +"..." : fileData.fileName;
   return (
-    <div className="fixed top-0 z-[999] flex flex-col visible h-screen w-full bg-white justify-center items-center transition-all duration-300">
+    <div className="fixed top-0 left-0 z-[999] flex flex-col visible h-screen w-full bg-white justify-center items-center transition-all duration-300">
       <small className="bg-primary-light rounded-full px-3 py-3 my-1">
         <FaCheck className="bg-primary-neutral size-10 rounded-full px-2 text-white" />
       </small>
