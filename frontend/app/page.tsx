@@ -2,6 +2,7 @@ import PixdocLogo from "@/public/modulesIcon/pixdoc.svg";
 import DocMergeLogo from "@/public/modulesIcon/docmerge.svg";
 import DocshiftLogo from "@/public/modulesIcon/docshift.svg";
 import VoxdocLogo from "@/public/modulesIcon/voxdoc.svg";
+import TextifyLogo from "@/public/modulesIcon/textify.svg"
 import Link from "next/link";
 import Image from "next/image";
 import NavBarComponent from "@/components/General/NavBarComponent";
@@ -11,7 +12,8 @@ function page() {
     { title: "pixdoc", Logo: PixdocLogo },
     { title: "docmerge", Logo: DocMergeLogo },
     { title: "docshift", Logo: DocshiftLogo },
-    { title: "voxdoc", Logo: VoxdocLogo },
+    { title: "textify", Logo: TextifyLogo },
+    // { title: "voxdoc", Logo: VoxdocLogo },
   ];
   return (
     <div className="flex flex-col w-full h-screen">
