@@ -47,7 +47,7 @@ function page() {
         </article>
         <Image src={HeaderImg} alt="Header image" className="size-100" />
       </header>
-
+<h2 className="mx-auto font-bold my-1">Our Modules</h2>
       <section className="flex my-3 flex-wrap  mx-auto my-auto justify-between w-[90%] max-w-[700px]">
         {moduleArr.map((elem, i) => {
           return (
